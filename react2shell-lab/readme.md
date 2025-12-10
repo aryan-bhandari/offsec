@@ -27,7 +27,7 @@ npx create-next-app@latest react2shell-lab
 # - TypeScript: Yes
 # - ESLint: Yes
 # - Tailwind: Yes
-# - App Router: YES (Required for vulnerability)
+# - App Router: YES (Required for vulnerability)```
 
 ### 3. Downgrade to Vulnerable Versions
 The default installation uses the latest secure version. You must force-install the vulnerable packages (Next.js 15.0.0 and React 19 RC).
