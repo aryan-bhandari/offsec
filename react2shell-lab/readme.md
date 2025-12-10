@@ -27,13 +27,15 @@ npx create-next-app@latest react2shell-lab
 # - TypeScript: Yes
 # - ESLint: Yes
 # - Tailwind: Yes
-# - App Router: YES (Required for vulnerability)```
+# - App Router: YES (Required for vulnerability)
+```
 
 ### 3. Downgrade to Vulnerable Versions
 The default installation uses the latest secure version. You must force-install the vulnerable packages (Next.js 15.0.0 and React 19 RC).
 
 ```cd react2shell-lab
-npm install next@15.0.0 react@19.0.0-rc-66855b96-20241106 react-dom@19.0.0-rc-66855b96-20241106 --force```
+npm install next@15.0.0 react@19.0.0-rc-66855b96-20241106 react-dom@19.0.0-rc-66855b96-20241106 --force
+```
 
 ### 4. Fix the "Geist Font" Crash
 The modern template expects newer font features that crash the older version of Next.js. You must clean the layout.tsx file.
@@ -61,10 +63,12 @@ export default function RootLayout({
     </html>
   );
 }
+```
+
 ### 5. Start the Server
 Run the development server.
-```npm run dev```
-
+```npm run dev
+```
 The target is now live at http://localhost:3000.
 
 ### 💥 Phase 2: The Attack (Exploitation)
@@ -129,4 +133,5 @@ if __name__ == "__main__":
     if len(sys.argv) < 3:
         print("Usage: python3 exploit.py <url> <command>")
         sys.exit(1)
-    exploit(sys.argv[1], sys.argv[2])```
+    exploit(sys.argv[1], sys.argv[2])
+```
